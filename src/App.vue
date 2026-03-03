@@ -3,13 +3,14 @@
     <h1>Explore the {{ totalNumOutlets }} Student Newspapers Across the U.S.</h1>
     <div class="intro">
     <p>Use the map below to discover our continuously updated list of student newspapers at colleges and universities nationwide. Click on the markers to learn about each outlet and visit their websites.</p>
-    <p>To add your student newspaper to the map, fill out <a href="https://forms.gle/B3Wuwd5bxRvzWtc79">this short form</a>.</p>
-    <p>To report an error within this map, please email Barbara Allen at bob@collegejournalism.org.</p> 
+    <p>To add your student newspaper to the map, fill out <a href="https://forms.gle/KqpgDV1uZ6Vo5vGn6">this short form</a>.</p>
+    <p>To report an error within this map, please email Sarah Gamard at scbgamard@gmail.com.</p> 
     </div>
     <br></br>
   <OutletSearchBar @college-selected="handleCollegeSelected" />
   <MapComponent :selectedCollege="selectedCollege" />
-    </div>
+  </div>
+  <footer>© 2026 <a href="https://www.uvm.edu/ccn">Center for Community News</a></footer>
 </template>
 
 <script>
@@ -78,6 +79,14 @@ a {
 
 a:hover {
   color: rgb(0, 50, 100);
+}
+
+footer {
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 50px;
+  height: 100px;
+  line-height: 50px
 }
 
 p {
