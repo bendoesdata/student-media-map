@@ -7,8 +7,8 @@ from datetime import datetime
 
 # --- Configuration ---
 # Replace with your Google Sheet details
-SPREADSHEET_ID = '1Z3waYLZ4eJXs_byDoRHVsh41-NCOTyEJL_KjceSuaSA'
-WORKSHEET_NAME = 'Main Student Media List'
+SPREADSHEET_ID = '1oiusNSAYrTzqz-eOOj_8ZKVFGKsPYqy2IQ0CFh9j8pM'
+WORKSHEET_NAME = 'live-student-media-database'
 # Replace with your Google Maps API Key
 GOOGLE_MAPS_API_KEY = 'AIzaSyBJXTdd_d_5BfopaF2p_o1XjVlEPaVoTnw'
 # Path to your local credentials file
