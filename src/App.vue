@@ -4,7 +4,7 @@
     <div class="intro">
     <p>Use the map below to discover our continuously updated list of student newspapers at colleges and universities nationwide. Click on the markers to learn about each outlet and visit their websites.</p>
     <p>To add your student newspaper to the map, fill out <a href="https://forms.gle/KqpgDV1uZ6Vo5vGn6">this short form</a>.</p>
-    <p>To report an error within this map, please email Sarah Gamard at scbgamard@gmail.com.</p> 
+    <p>To report an error within this map, please email Program Coordinator Sarah Gamard at sarah.gamard@uvm.edu.</p> 
     </div>
     <br></br>
   <OutletSearchBar @college-selected="handleCollegeSelected" />
